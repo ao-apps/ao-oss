@@ -130,6 +130,10 @@
   path = lang
   url = git@github.com:ao-apps/ao-lang.git
   branch = master
+[submodule "maven-repository-cache"]
+  path = maven-repository-cache
+  url = git@github.com:ao-apps/ao-maven-repository-cache.git
+  branch = master
 [submodule "messaging"]
   path = messaging
   url = git@github.com:ao-apps/ao-messaging.git
