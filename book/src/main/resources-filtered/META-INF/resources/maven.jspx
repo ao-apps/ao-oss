@@ -32,13 +32,14 @@ along with ao-oss.  If not, see <https://www.gnu.org/licenses/>.
   <core:page
     title="Maven Build"
     datePublished="2021-06-02T00:59:52-05:00"
-    dateModified="2025-11-22T08:08:36Z"
+    dateModified="2026-12-01T20:19:24Z"
   >
     <!-- Note: Changes here must also be applied to README.md -->
     <core:child book="/ant-tasks" page="/index.jspx" />
     <core:child book="/checkstyle-config" page="/index.jspx" />
     <core:child book="/javadoc-offline" page="/index.jspx" />
     <core:child book="/javadoc-resources" page="/index.jspx" />
+    <core:child book="/maven-repository-cache" page="/index.jspx" />
     <core:child book="/parent" page="/index.jspx" />
     <core:child book="/pgp-keys-map" page="/index.jspx" />
     <core:child book="/jakartaee-web-profile-bom" page="/index.jspx" />

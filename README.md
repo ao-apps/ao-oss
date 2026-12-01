@@ -50,6 +50,7 @@ Open-source tools to assist developers in writing better software faster.
 * [AO Checkstyle Config](https://github.com/ao-apps/ao-checkstyle-config)
 * [AO Javadoc Offline](https://github.com/ao-apps/ao-javadoc-offline)
 * [AO Javadoc Resources](https://github.com/ao-apps/ao-javadoc-resources)
+* [AO Maven Repository Cache](https://github.com/ao-apps/ao-maven-repository-cache)
 * [AO OSS Parent](https://github.com/ao-apps/ao-oss-parent)
 * [AO PGP Keys Map](https://github.com/ao-apps/pgp-keys-map)
 * [Jakarta EE Web Profile BOM](https://github.com/ao-apps/jakartaee-web-profile-bom)

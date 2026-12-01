@@ -179,6 +179,7 @@ along with ao-oss.  If not, see <https://www.gnu.org/licenses/>.
     <module>javadoc-resources</module>
     <module>lang</module>
     <module>lang/devel</module>
+    <module>maven-repository-cache</module>
     <module>messaging</module>
     <module>net-types</module>
     <module>net-types/devel</module>
@@ -283,6 +284,7 @@ along with ao-oss.  If not, see <https://www.gnu.org/licenses/>.
         <module>javadoc-offline/book</module>
         <module>javadoc-resources/book</module>
         <module>lang/book</module>
+        <module>maven-repository-cache/book</module>
         <module>mime-mappings</module>
         <module>mime-mappings/book</module>
         <module>net-types/book</module>
